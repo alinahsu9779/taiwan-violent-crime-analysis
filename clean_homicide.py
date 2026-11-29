@@ -1,7 +1,7 @@
 
 import pandas as pd
 
-raw = pd.read_csv("/Users/alina/Desktop/data/homicide_all.csv",
+raw = pd.read_csv("homicide_all.csv",
                   encoding="utf-8-sig", header=None, dtype=str)
 
 # print(raw.shape)
@@ -35,6 +35,6 @@ df["被害人/發生數"] = (df["被害人"] / df["發生數"]).round(2)
 print(df)
 
 # 6. 存檔
-df.to_csv("/Users/alina/Desktop/data/homicide_national.csv",
+df.to_csv("homicide_national.csv",
           index=False, encoding="utf-8-sig")
 print("已存檔")

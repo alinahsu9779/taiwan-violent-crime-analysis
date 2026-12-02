@@ -558,7 +558,7 @@ box-shadow: 0 6px 18px rgba(0,0,0,0.4);
   position: absolute;
   right: clamp(32px, 4vw, 64px);
   bottom: clamp(68px, 9vh, 96px); /* 預留底部空間，避免擋到右下角導覽按鈕與 1/9 頁碼 */
-  display: flex;
+  display: none;
   gap: clamp(16px, 2vw, 26px);
   z-index: 5;
 }

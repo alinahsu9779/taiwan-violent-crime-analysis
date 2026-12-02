@@ -562,6 +562,10 @@ box-shadow: 0 6px 18px rgba(0,0,0,0.4);
   gap: clamp(16px, 2vw, 26px);
   z-index: 5;
 }
+/* 只有當封面頁處於啟用狀態（.active）時，才顯示雙 QR Code，翻到第 2 頁就自動隱藏 */
+.slide.active .cover-qr-group {
+  display: flex;
+}
 
 /* 單張 QR Code 卡片外框（支援點擊跳轉與懸浮特效） */
 .qr-card {
